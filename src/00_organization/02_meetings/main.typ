@@ -142,7 +142,9 @@ Notizen
   - [ ] Compared 150 different rew/obs methods
 - [ ] Thesis Annotations
   - [ ] #rect(width: 100%)[
-      Mine:
+      2.1:
+
+      Mine (old):
       $ p(tau) = p(s_0) product_(t=0)^oo pi(a_t|s_t) p(s_(t+1), r_(t+1) | s_t, a_t) $
 
       B.S. (5.3):
@@ -151,5 +153,6 @@ Notizen
       & = pi(A_t | S_t) p(S_(t+1) | S_t, A_t) pi(A_(t+1)|S_(t+1)) ... p(S_T|S_(T-1), A_(T-1) \
       & = product_(k=t)^(T-1) pi(A_k | S_k) p(S_(k+1) | S_k, A_k) $
     ]
+  - [ ] 2.1: "sampling the current policy"?
 - [ ] submission
   - [ ] sufficient to print at oth?

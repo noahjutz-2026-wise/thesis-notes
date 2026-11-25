@@ -120,28 +120,26 @@ Notizen
 
 = Ergebnisse (Weiß-5 2026-11-25)
 
-- [ ] No Results
-  - Sim: 0% accuracy
-  - Real: Backend incomplete
-  - Sysid: Dont know anything
-- [ ] Blocker
-  - [ ] Sim training not converging -- can skip?
-  - [ ] Sysid not working -- can skip?
-- [ ] Scientific approach
-  - [ ] OFAT okay?
-  - [ ] No Comparability with CR & Baseline at 0% -- how to compare?
-- [ ] Progress update
-  - [ ] Rewrote CR
-  - [ ] Compared different rew/obs methods
-  - [ ] MJLab GPU Training
-- [ ] Priorities
-  - [ ] Unity evaluation
-  - [ ] MuJoCo Convergence
-  - [ ] Real backend CV Pipeline
-  - [ ] System Identification
-  - [ ] Compared 150 different rew/obs methods
-- [ ] Thesis Annotations
-  - [ ] #rect(width: 100%)[
+- [x] Blocker
+  - [x] Sim training not converging -- can skip?
+  - [x] Sysid not working -- can skip?
+    - if not done, simply state partial progress
+- [/] Scientific approach
+  - [x] OFAT okay?
+    - yes
+  - [/] No Comparability with CR & Baseline at 0% -- how to compare?
+    - rewrite RQ
+- [x] Progress update
+  - [x] Rewrote CR
+  - [x] Compared different rew/obs methods
+  - [x] MJLab GPU Training
+- [x] Priorities
+  - [x] *1* MuJoCo Convergence
+  - [x] *2* Real backend CV Pipeline
+  - [x] System Identification
+  - [x] Unity evaluation
+- [x] Thesis Annotations
+  - [x] #rect(width: 100%)[
       2.1:
 
       Mine (old):
@@ -153,6 +151,10 @@ Notizen
       & = pi(A_t | S_t) p(S_(t+1) | S_t, A_t) pi(A_(t+1)|S_(t+1)) ... p(S_T|S_(T-1), A_(T-1) \
       & = product_(k=t)^(T-1) pi(A_k | S_k) p(S_(k+1) | S_k, A_k) $
     ]
-  - [ ] 2.1: "sampling the current policy"?
-- [ ] submission
-  - [ ] sufficient to print at oth?
+  - [x] 2.1: "sampling the current policy"?
+    - explicitly state that "estimate" refers to $Q$, $V$
+- [x] submission
+  - [x] sufficient to print at oth?
+    - yes. plastic binder enough. 2 copies + usb stick. try exam office first, then prof. weiß.
+- [ ] other
+-

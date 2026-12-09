@@ -118,7 +118,7 @@ Notizen
 
 - [x] Hardware Setup
 
-= Ergebnisse (Weiß-5 2026-11-25)
+= Results (Weiß-5 2026-11-25)
 
 - [x] Blocker
   - [x] Sim training not converging -- can skip?
@@ -156,5 +156,5 @@ Notizen
 - [x] submission
   - [x] sufficient to print at oth?
     - yes. plastic binder enough. 2 copies + usb stick. try exam office first, then prof. weiß.
-- [ ] other
--
+
+= Results (Weiß-6 2026-12-15)

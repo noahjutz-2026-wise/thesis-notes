@@ -165,6 +165,7 @@ Notizen
   - [ ] Trained for 300K iterations
 - [ ] Blocker
   - [ ] MuJoCo Unstable: Don't know enough about physics / simulator
+    - Literature Recommendation for ball-on-plate dynamics
   - [ ] RSL-RL PPO Diverges: Don't know enough about PPO
 - [ ] Other
   - [ ] Todo: Delete DreamerV3 Section (irrelevant & I don't understand it)

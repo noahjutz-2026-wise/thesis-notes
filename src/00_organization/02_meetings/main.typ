@@ -157,4 +157,18 @@ Notizen
   - [x] sufficient to print at oth?
     - yes. plastic binder enough. 2 copies + usb stick. try exam office first, then prof. weiß.
 
-= Results (Weiß-6 2026-12-15)
+= Final changes (Weiß-6 2026-12-15 v1.0.0-rc01)
+
+- [ ] Progress update
+  - [ ] Finished reward map
+  - [ ] Created simple ball-on-plane environment
+  - [ ] Trained for 300K iterations
+- [ ] Blocker
+  - [ ] MuJoCo Unstable: Don't know enough about physics / simulator
+  - [ ] RSL-RL PPO Diverges: Don't know enough about PPO
+- [ ] Other
+  - [ ] Todo: Delete DreamerV3 Section (irrelevant & I don't understand it)
+  - [ ] Restructure unfinished stuff?
+- [ ] Results !
+  - [ ] New RQ? (now: How well can you train this env in sim?)
+  - [ ] No baselines -- okay?

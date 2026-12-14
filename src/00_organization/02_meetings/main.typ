@@ -163,6 +163,7 @@ Notizen
   - [ ] Finished reward map
   - [ ] Created simple ball-on-plane environment with PID Controller
   - [ ] Trained for 300K iterations
+  - [ ] Reading "Feedback systems: an introduction for scientists and engineers"
 - [ ] Blocker
   - [ ] MuJoCo Unstable: Don't know enough about physics / simulator
     - Literature Recommendation for ball-on-plate dynamics

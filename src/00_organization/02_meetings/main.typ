@@ -161,7 +161,7 @@ Notizen
 
 - [ ] Progress update
   - [ ] Finished reward map
-  - [ ] Created simple ball-on-plane environment
+  - [ ] Created simple ball-on-plane environment with PID Controller
   - [ ] Trained for 300K iterations
 - [ ] Blocker
   - [ ] MuJoCo Unstable: Don't know enough about physics / simulator

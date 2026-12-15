@@ -157,16 +157,15 @@ Notizen
   - [x] sufficient to print at oth?
     - yes. plastic binder enough. 2 copies + usb stick. try exam office first, then prof. weiß.
 
-= Final changes (Weiß-6 2026-12-15 v1.0.0-rc01)
+= Final changes (Weiß-6 2026-12-16)
 
 - [ ] Progress update
-  - [ ] Finished reward map
   - [ ] Created simple ball-on-plane environment with PID Controller
   - [ ] Trained for 300K iterations
   - [ ] Reading "Feedback systems: an introduction for scientists and engineers"
 - [ ] Blocker
   - [ ] MuJoCo Unstable: Don't know enough about physics / simulator
-    - Literature Recommendation for ball-on-plate dynamics
+    - [ ] Literature Recommendation for ball-on-plate dynamics
   - [ ] RSL-RL PPO Diverges: Don't know enough about PPO
 - [ ] Other
   - [ ] Todo: Delete DreamerV3 Section (irrelevant & I don't understand it)
@@ -174,3 +173,6 @@ Notizen
 - [ ] Results !
   - [ ] New RQ? (now: How well can you train this env in sim?)
   - [ ] No baselines -- okay?
+- [ ] Thesis Annotations
+  - [ ] Hervorheben: *bold*?
+  - [ ] read successive changes: analyze results for different configurations

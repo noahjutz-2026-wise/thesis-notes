@@ -163,6 +163,8 @@ Notizen
   - [ ] Created simple ball-on-plane environment with PID Controller
   - [ ] Trained for 300K iterations
   - [ ] Reading "Feedback systems: an introduction for scientists and engineers"
+  - [ ] Reading "Rigid Body Dynamics Algorithms"
+  - [ ] Reading "Modern Robotics: Mechanics, Planning, and Control"
 - [ ] Blocker
   - [ ] MuJoCo Unstable: Don't know enough about physics / simulator
     - [ ] Literature Recommendation for ball-on-plate dynamics
@@ -180,3 +182,4 @@ Notizen
 - [ ] Bachelorseminar
   - [ ] Date: before 4.1.27 or Feb/Mar/Later
   - [ ] English or German
+- [ ] Noteneinsicht

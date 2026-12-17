@@ -177,4 +177,6 @@ Notizen
   - [ ] Hervorheben: *bold*?
   - [ ] read successive changes: analyze results for different configurations
 - [ ] Antrag auf Verlängerung 7 Tage $->$ 30.12.
-- [ ] Bachelorseminar vor 4.1.27 oder Feb/März/Später
+- [ ] Bachelorseminar
+  - [ ] Date: before 4.1.27 or Feb/Mar/Later
+  - [ ] English or German

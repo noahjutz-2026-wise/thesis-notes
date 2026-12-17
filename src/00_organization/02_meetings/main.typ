@@ -176,3 +176,4 @@ Notizen
 - [ ] Thesis Annotations
   - [ ] Hervorheben: *bold*?
   - [ ] read successive changes: analyze results for different configurations
+- [ ] Antrag auf Verlängerung 7 Tage $->$ 30.12.
